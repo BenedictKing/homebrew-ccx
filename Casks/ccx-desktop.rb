@@ -1,8 +1,8 @@
 cask "ccx-desktop" do
   arch arm: "arm64", intel: "amd64"
-  version "2.9.36"
-  sha256 arm:   "db97086e21f3fc33b32e6673066b4f5c9bc059420aa4743a250179490a6ecdb8",
-         intel: "d9079fbfe060e447dcc17db5c4358d22dcc512c61e794c6514fa2db66cb5d21e"
+  version "2.9.37"
+  sha256 arm:   "b1bbef19c8dcc688ffe15f3e7edfdc358fc8ca89445c3b2024d398d9d56f3f92",
+         intel: "b2bb228a8f23c68db06d5e13ad95080af55e7cf4b8680bf7ab5a21aa8eda8c1e"
 
   url "https://github.com/BenedictKing/ccx/releases/download/v#{version}/CCX-Desktop-#{version}-darwin-#{arch}.dmg",
       verified: "github.com/BenedictKing/ccx/"
